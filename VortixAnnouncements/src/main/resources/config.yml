@@ -1,38 +1,41 @@
 # ========================================================
-# VORTIX ANNOUNCEMENTS - CONFIGURATION (Paper 26.3-251)
+# VORTIX ANNOUNCEMENTS - CONFIGURATION
 # ========================================================
 
-# Announcement interval in seconds (300 = 5 minutes)
-interval-seconds: 300
+settings:
+  interval-seconds: 300
+  random-order: false
 
-# Play a subtle notification sound when an announcement is sent
 sound:
   enabled: true
-  name: "entity.experience_orb.pickup"
+  type: "ENTITY_EXPERIENCE_ORB_PICKUP"
   volume: 0.6
   pitch: 1.2
 
-# Divider bars & header (Bedrock + Java compatible)
-format:
-  top-bar: "<#38BDF8><strikethrough>                                                  </strikethrough>"
-  bottom-bar: "<#38BDF8><strikethrough>                                                  </strikethrough>"
-  header: "  <gradient:#38BDF8:#FFFFFF><bold>VORTIX</bold></gradient> <dark_gray>┃ <white><bold>LIFESTEAL SMP</bold>"
+formatting:
+  top-bar: "<dark_gray><strikethrough>                                                  </strikethrough>"
+  bottom-bar: "<dark_gray><strikethrough>                                                  </strikethrough>"
+  header: "  <gradient:#EF4444:#991B1B><bold>VORTIX</bold></gradient> <dark_gray>┃ <white><bold>LIFESTEAL SMP</bold>"
+  prefix: "<gradient:#EF4444:#991B1B><bold>VORTIX</bold></gradient> <dark_gray>» <white>"
 
-# Rotating Announcements (Store & paid rank messages removed)
+messages:
+  no-permission: "<#EF4444>You do not have permission to use this command."
+  reloaded: "<white>Configuration reloaded successfully."
+  next-sent: "<white>Sent the next scheduled announcement."
+  toggled-on: "<white>Auto-announcements are now <#22C55E><bold>ENABLED</bold><white>."
+  toggled-off: "<white>Auto-announcements are now <#EF4444><bold>DISABLED</bold><white>."
+  usage: "<white>Usage: <#EF4444>/vortixannouncements <reload|broadcast|next|toggle>"
+
 announcements:
   discord:
-    lines:
-      - "  <white>Join our official <gradient:#38BDF8:#FFFFFF><bold>Discord Community</bold></gradient> <white>for updates,"
-      - "  <white>giveaways, and patch notes: <#38BDF8><underlined><click:open_url:'https://discord.gg/GudWa5NGa'>https://discord.gg/GudWa5NGa</click></underlined>"
+    - "  <white>Join our official <#EF4444><bold>Discord Community</bold> <white>for updates,"
+    - "  <white>events, and patch notes: <#EF4444><underlined><click:open_url:'https://discord.gg'>https://discord.gg</click></underlined>"
   lifesteal:
-    lines:
-      - "  <white>Eliminate other players to <#38BDF8><bold>steal their hearts</bold><white>!"
-      - "  <gray>Reach 0 hearts and face a temporary death-ban—fight smart."
+    - "  <white>Eliminate other players to <#EF4444><bold>steal their hearts</bold><white>!"
+    - "  <gray>Reach 0 hearts and face a temporary death-ban—fight smart."
   fairplay:
-    lines:
-      - "  <white>Keep Lifesteal fair: <#EF4444><bold>cheating or exploiting</bold> <white>is strictly prohibited."
-      - "  <gray>Report rulebreakers in our Discord: <#38BDF8>discord.gg/GudWa5NGa"
+    - "  <white>Keep Lifesteal fair: <#EF4444><bold>cheating or exploiting</bold> <white>is strictly prohibited."
+    - "  <gray>Report rulebreakers on Discord: <#EF4444>discord.gg/GudWa5NGa"
   toggle:
-    lines:
-      - "  <white>Prefer a quieter chat? Toggle auto-broadcasts anytime"
-      - "  <white>using <#38BDF8><bold>/vortixannouncements toggle</bold><white>."
+    - "  <white>Prefer a quieter chat? Toggle auto-broadcasts anytime"
+    - "  <white>using <#EF4444><bold>/vortixannouncements toggle</bold><white>."

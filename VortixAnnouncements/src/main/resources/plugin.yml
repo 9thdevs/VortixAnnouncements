@@ -1,20 +1,19 @@
 name: VortixAnnouncements
 version: '1.0.0'
-main: gg.vortix.vortixannouncements.VortixAnnouncements
+main: gg.vortix.announcements.VortixAnnouncements
 api-version: '1.21'
 author: 9thdevs
-description: Automated and manual announcements for Vortix Lifesteal SMP
+description: Automated and manual announcements for VORTIX Lifesteal SMP
 
 commands:
   vortixannouncements:
-    description: Manage VortixAnnouncements
-    usage: /<command> <reload|broadcast|next|toggle>
-    permission: vortixannouncements.admin
+    description: Manage VORTIX announcements
+    usage: /vortixannouncements <reload|broadcast|next|toggle>
 
 permissions:
   vortixannouncements.admin:
-    description: Allows managing VortixAnnouncements
+    description: Allows reloading, broadcasting, and skipping announcements
     default: op
   vortixannouncements.toggle:
-    description: Allows toggling auto-announcements
+    description: Allows toggling personal auto-announcements
     default: true
