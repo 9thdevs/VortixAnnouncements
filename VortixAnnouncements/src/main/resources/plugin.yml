@@ -1,18 +1,20 @@
 name: VortixAnnouncements
-version: 1.0.0
-main: gg.vortix.announcements.VortixAnnouncements
-api-version: '1.20'
-description: Custom automated chat announcements for VORTIX (Java & Bedrock compatible)
-authors: [VORTIX]
+version: '1.0.0'
+main: gg.vortix.vortixannouncements.VortixAnnouncements
+api-version: '1.21'
+author: 9thdevs
+description: Automated and manual announcements for Vortix Lifesteal SMP
 
 commands:
-  vortixannounce:
-    description: Manage and broadcast VORTIX announcements
-    usage: /vortixannounce <reload|list|broadcast>
-    aliases: [va, vannounce]
-    permission: vortixannounce.admin
+  vortixannouncements:
+    description: Manage VortixAnnouncements
+    usage: /<command> <reload|broadcast|next|toggle>
+    permission: vortixannouncements.admin
 
 permissions:
-  vortixannounce.admin:
-    description: Full access to VortixAnnouncements commands
+  vortixannouncements.admin:
+    description: Allows managing VortixAnnouncements
     default: op
+  vortixannouncements.toggle:
+    description: Allows toggling auto-announcements
+    default: true

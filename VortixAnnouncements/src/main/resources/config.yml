@@ -1,48 +1,38 @@
-# ============================================================
-#   VORTIX ANNOUNCEMENTS CONFIGURATION
-#   Supports MiniMessage (<gradient:#FF1E1E:#8B0000>text</gradient>, <bold>, <#FF1E1E>)
-#   and Legacy HEX/Color codes (&#FF1E1E, &c, &l, etc.)
-# ============================================================
+# ========================================================
+# VORTIX ANNOUNCEMENTS - CONFIGURATION (Paper 26.3-251)
+# ========================================================
 
-settings:
-  # Enable or disable automatic scheduled broadcasts
+# Announcement interval in seconds (300 = 5 minutes)
+interval-seconds: 300
+
+# Play a subtle notification sound when an announcement is sent
+sound:
   enabled: true
-  # Time in seconds between automatic announcements
-  interval-seconds: 180
-  # Broadcast announcements in order (true) or randomly (false)
-  sequential: true
-  # Sound settings (set enabled to false to disable)
-  sound:
-    enabled: true
-    name: "BLOCK_NOTE_BLOCK_PLING"
-    volume: 1.0
-    pitch: 0.8
+  name: "entity.experience_orb.pickup"
+  volume: 0.6
+  pitch: 1.2
 
-formatting:
-  top-border: "<dark_red><strikethrough>                                                                </strikethrough></dark_red>"
-  prefix: "<gradient:#FF1E1E:#B30000><bold>⚡ VORTIX</bold></gradient> <dark_gray><bold>┃</bold></dark_gray> "
-  bottom-border: "<dark_red><strikethrough>                                                                </strikethrough></dark_red>"
+# Divider bars & header (Bedrock + Java compatible)
+format:
+  top-bar: "<#38BDF8><strikethrough>                                                  </strikethrough>"
+  bottom-bar: "<#38BDF8><strikethrough>                                                  </strikethrough>"
+  header: "  <gradient:#38BDF8:#FFFFFF><bold>VORTIX</bold></gradient> <dark_gray>┃ <white><bold>LIFESTEAL SMP</bold>"
 
-# Individual announcements
-# You can add, edit, or remove IDs freely.
+# Rotating Announcements (Store & paid rank messages removed)
 announcements:
   discord:
-    enabled: true
     lines:
-      - "<white>Join the official <#FF1E1E><bold>VORTIX</bold></#FF1E1E> Discord community!"
-      - "<gray>Link: <#FF4C4C><click:open_url:'https://discord.gg/vortix'><underlined>discord.gg/vortix</underlined></click></#FF4C4C>"
-  store:
-    enabled: true
+      - "  <white>Join our official <gradient:#38BDF8:#FFFFFF><bold>Discord Community</bold></gradient> <white>for updates,"
+      - "  <white>giveaways, and patch notes: <#38BDF8><underlined><click:open_url:'https://discord.gg/GudWa5NGa'>https://discord.gg/GudWa5NGa</click></underlined>"
+  lifesteal:
     lines:
-      - "<white>Support the network and unlock exclusive ranks & perks!"
-      - "<gray>Visit: <#FF1E1E><bold><click:open_url:'https://store.vortix.gg'>store.vortix.gg</click></bold></#FF1E1E>"
-  support:
-    enabled: true
+      - "  <white>Eliminate other players to <#38BDF8><bold>steal their hearts</bold><white>!"
+      - "  <gray>Reach 0 hearts and face a temporary death-ban—fight smart."
+  fairplay:
     lines:
-      - "<white>Need assistance or spotted a rule-breaker?"
-      - "<gray>Use <#FF1E1E>/helpop <message></#FF1E1E> to alert online staff immediately."
-  rules:
-    enabled: false
+      - "  <white>Keep Lifesteal fair: <#EF4444><bold>cheating or exploiting</bold> <white>is strictly prohibited."
+      - "  <gray>Report rulebreakers in our Discord: <#38BDF8>discord.gg/GudWa5NGa"
+  toggle:
     lines:
-      - "<white>Make sure to follow all server rules to keep <#FF1E1E><bold>VORTIX</bold></#FF1E1E> fair for everyone."
-      - "<gray>Type <#FF4C4C>/rules</#FF4C4C> in chat to review them."
+      - "  <white>Prefer a quieter chat? Toggle auto-broadcasts anytime"
+      - "  <white>using <#38BDF8><bold>/vortixannouncements toggle</bold><white>."
