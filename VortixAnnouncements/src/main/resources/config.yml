@@ -1,0 +1,48 @@
+# ============================================================
+#   VORTIX ANNOUNCEMENTS CONFIGURATION
+#   Supports MiniMessage (<gradient:#FF1E1E:#8B0000>text</gradient>, <bold>, <#FF1E1E>)
+#   and Legacy HEX/Color codes (&#FF1E1E, &c, &l, etc.)
+# ============================================================
+
+settings:
+  # Enable or disable automatic scheduled broadcasts
+  enabled: true
+  # Time in seconds between automatic announcements
+  interval-seconds: 180
+  # Broadcast announcements in order (true) or randomly (false)
+  sequential: true
+  # Sound settings (set enabled to false to disable)
+  sound:
+    enabled: true
+    name: "BLOCK_NOTE_BLOCK_PLING"
+    volume: 1.0
+    pitch: 0.8
+
+formatting:
+  top-border: "<dark_red><strikethrough>                                                                </strikethrough></dark_red>"
+  prefix: "<gradient:#FF1E1E:#B30000><bold>⚡ VORTIX</bold></gradient> <dark_gray><bold>┃</bold></dark_gray> "
+  bottom-border: "<dark_red><strikethrough>                                                                </strikethrough></dark_red>"
+
+# Individual announcements
+# You can add, edit, or remove IDs freely.
+announcements:
+  discord:
+    enabled: true
+    lines:
+      - "<white>Join the official <#FF1E1E><bold>VORTIX</bold></#FF1E1E> Discord community!"
+      - "<gray>Link: <#FF4C4C><click:open_url:'https://discord.gg/vortix'><underlined>discord.gg/vortix</underlined></click></#FF4C4C>"
+  store:
+    enabled: true
+    lines:
+      - "<white>Support the network and unlock exclusive ranks & perks!"
+      - "<gray>Visit: <#FF1E1E><bold><click:open_url:'https://store.vortix.gg'>store.vortix.gg</click></bold></#FF1E1E>"
+  support:
+    enabled: true
+    lines:
+      - "<white>Need assistance or spotted a rule-breaker?"
+      - "<gray>Use <#FF1E1E>/helpop <message></#FF1E1E> to alert online staff immediately."
+  rules:
+    enabled: false
+    lines:
+      - "<white>Make sure to follow all server rules to keep <#FF1E1E><bold>VORTIX</bold></#FF1E1E> fair for everyone."
+      - "<gray>Type <#FF4C4C>/rules</#FF4C4C> in chat to review them."
